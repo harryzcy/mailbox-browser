@@ -13,7 +13,7 @@ jobs:
     name: Release on GitHub
     permissions:
       contents: write
-    uses: harryzcy/github-actions/.github/workflows/release.yml@2ae43e8d3c81b18287d9eb0f6221478fe053698a # main
+    uses: harryzcy/github-actions/.github/workflows/release.yml@3b16488af9e2dafb70f893a70396a81d9af61f6a # main
 
   release-docker:
     name: Release on Docker Hub
