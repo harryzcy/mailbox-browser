@@ -15,7 +15,9 @@ export function useDraftAutosave() {
 
   const { trigger: triggerSaveEmail } = useSaveEmail()
 
+  // The throttled value decides when to save, the latest draft what to save.
   useEffect(() => {
+    // oxlint-disable-next-line react/exhaustive-effect-dependencies
     if (!draftEmail) return
     if (isLocalDraftID(draftEmail.messageID)) return
 
@@ -33,7 +35,6 @@ export function useDraftAutosave() {
     }).catch((e: unknown) => {
       console.error('Failed to save draft', e)
     })
-    // the throttled value decides when to save, the latest draft what to save
     // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, [throttledDraftEmail])
 
