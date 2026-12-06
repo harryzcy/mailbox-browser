@@ -44,7 +44,7 @@ export default function EmailList() {
     // Restores the saved position once on mount. scrollYPosition is written by
     // this list's own onScroll handler, so depending on it would make every
     // scroll event scroll the list again.
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react-hooks/exhaustive-deps, react/exhaustive-effect-dependencies
   }, [])
 
   const toggleSelected = (messageID: string) => {

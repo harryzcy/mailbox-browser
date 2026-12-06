@@ -320,10 +320,14 @@ function getSelectedNode(selection: RangeSelection) {
   if (anchorNode === focusNode) {
     return anchorNode
   }
+  // Lexical types selection points as the structural PointType, but they are
+  // always Point instances at runtime, which is what $isAtNodeEnd expects.
   const isBackward = selection.isBackward()
   if (isBackward) {
+    // oxlint-disable-next-line typescript/no-unsafe-class-instance-assignment
     return $isAtNodeEnd(focus) ? anchorNode : focusNode
   }
+  // oxlint-disable-next-line typescript/no-unsafe-class-instance-assignment
   return $isAtNodeEnd(anchor) ? focusNode : anchorNode
 }
 

@@ -410,7 +410,7 @@ function EmailBlock(props: EmailBlockProps) {
     // Mark-as-read is a one-shot on open. markReadInList is redefined every
     // render and updates the email list, so depending on it would re-fire this
     // effect.
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react-hooks/exhaustive-deps, react/exhaustive-effect-dependencies
   }, [])
 
   useEffect(() => {
