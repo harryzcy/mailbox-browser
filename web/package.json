@@ -25,7 +25,7 @@
     "@lexical/selection": "0.54.0",
     "@lexical/table": "0.54.0",
     "@lexical/utils": "0.54.0",
-    "@radix-ui/react-toast": "1.3.3",
+    "@radix-ui/react-toast": "1.3.4",
     "@tailwindcss/vite": "4.3.5",
     "clsx": "2.1.1",
     "domhandler": "6.0.1",
