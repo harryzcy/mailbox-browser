@@ -53,7 +53,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "eslint-plugin-better-tailwindcss": "4.11.0",
     "happy-dom": "21.0.4",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "prettier": "3.10.2",
     "prettier-plugin-tailwindcss": "0.8.1",
