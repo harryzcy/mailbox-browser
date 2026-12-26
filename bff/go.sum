@@ -2,8 +2,8 @@ github.com/aws/aws-sdk-go-v2 v1.51.2 h1:qctFgj+9zkrTcCOqHm5ZlrXToyVXLPUYF2uFSO4Z
 github.com/aws/aws-sdk-go-v2 v1.51.2/go.mod h1:w2QxbADxvPZZyTa2RUgI+/pPbAHdp6q9fi5tDcNVIEE=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.3 h1:KnMBTPEUFUvHN7M+U82Xtd1a0wk4lVhVGU7UGtW9/8I=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.3/go.mod h1:wUM+DzfIkg3rlvlUhOCrDdZWJ72wYTGeSlfsEM1Yf3I=
-github.com/aws/smithy-go v1.32.0 h1:5NA31XJg0zfhyeKUWhP+oaLjXOI+B1VbDdej8dVGiFw=
-github.com/aws/smithy-go v1.32.0/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
+github.com/aws/smithy-go v1.32.1 h1:JJPMm35jm+MYie9U2qBYziZyIaAQtz5JCG3G8f/Ck/o=
+github.com/aws/smithy-go v1.32.1/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
 github.com/bytedance/gopkg v0.2.0 h1:/AkkCwHzmJxeD2TutArXM8zpXDpMbyK00gs+YOb/9BM=
 github.com/bytedance/gopkg v0.2.0/go.mod h1:v1zWfPm21Fb+OsyXN2VAHdL6TBb2L88anLQgdyje6R4=
 github.com/bytedance/sonic v1.16.0 h1:puri8XAtl1iWvIEPbrzEn1lJ+wFF4ra1GN+lt1Y97go=
