@@ -3,8 +3,8 @@ module github.com/harryzcy/mailbox-browser/bff
 go 1.27.0
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.3
-	github.com/aws/aws-sdk-go-v2/credentials v1.22.4
+	github.com/aws/aws-sdk-go-v2 v1.51.4
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.5
 	github.com/gin-contrib/zap v1.1.13
 	github.com/gin-gonic/gin v1.13.0
 	github.com/spf13/viper v1.21.0
