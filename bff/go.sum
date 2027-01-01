@@ -1,7 +1,7 @@
-github.com/aws/aws-sdk-go-v2 v1.51.2 h1:qctFgj+9zkrTcCOqHm5ZlrXToyVXLPUYF2uFSO4ZGfY=
-github.com/aws/aws-sdk-go-v2 v1.51.2/go.mod h1:w2QxbADxvPZZyTa2RUgI+/pPbAHdp6q9fi5tDcNVIEE=
-github.com/aws/aws-sdk-go-v2/credentials v1.22.3 h1:KnMBTPEUFUvHN7M+U82Xtd1a0wk4lVhVGU7UGtW9/8I=
-github.com/aws/aws-sdk-go-v2/credentials v1.22.3/go.mod h1:wUM+DzfIkg3rlvlUhOCrDdZWJ72wYTGeSlfsEM1Yf3I=
+github.com/aws/aws-sdk-go-v2 v1.51.3 h1:14CcycgaTGjTgoz1PMQKpPQzZek+nYAOEjS5D4FwIck=
+github.com/aws/aws-sdk-go-v2 v1.51.3/go.mod h1:vEBE0Fa9dZbcbdV0CEo4AsVPH1yq5N7/J0ATL+cNrr8=
+github.com/aws/aws-sdk-go-v2/credentials v1.22.4 h1:6Rp7yBt3lTAj+iUd/yw801BxSvGR2V/AJFRPVLwCnTg=
+github.com/aws/aws-sdk-go-v2/credentials v1.22.4/go.mod h1:lkJarCFXUNXgXTOEs0o8wcDIqghxG12PfEWDpYK+J04=
 github.com/aws/smithy-go v1.33.1 h1:7t53nRpRjJkUFvniULucl3/lo8y4YzUtge8NNShFFy0=
 github.com/aws/smithy-go v1.33.1/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
 github.com/bytedance/gopkg v0.2.0 h1:/AkkCwHzmJxeD2TutArXM8zpXDpMbyK00gs+YOb/9BM=
