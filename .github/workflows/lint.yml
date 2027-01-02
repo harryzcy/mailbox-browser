@@ -16,22 +16,22 @@ permissions:
 jobs:
   super-linter:
     name: Super Linter
-    uses: harryzcy/github-actions/.github/workflows/linter.yml@43301c16c6bc6979440f279b1350fc85af1a17db # main
+    uses: harryzcy/github-actions/.github/workflows/linter.yml@36abe7f722175098b41cd0c2d895e82cf7f649e5 # main
 
   go-lint:
     name: Go Lint
-    uses: harryzcy/github-actions/.github/workflows/golangci-lint.yml@43301c16c6bc6979440f279b1350fc85af1a17db # main
+    uses: harryzcy/github-actions/.github/workflows/golangci-lint.yml@36abe7f722175098b41cd0c2d895e82cf7f649e5 # main
     with:
       working-directory: bff
 
   prettier:
     name: Prettier
-    uses: harryzcy/github-actions/.github/workflows/prettier.yml@43301c16c6bc6979440f279b1350fc85af1a17db # main
+    uses: harryzcy/github-actions/.github/workflows/prettier.yml@36abe7f722175098b41cd0c2d895e82cf7f649e5 # main
     with:
       working-directory: web
 
   oxlint:
     name: Oxlint
-    uses: harryzcy/github-actions/.github/workflows/npm-lint.yml@43301c16c6bc6979440f279b1350fc85af1a17db # main
+    uses: harryzcy/github-actions/.github/workflows/npm-lint.yml@36abe7f722175098b41cd0c2d895e82cf7f649e5 # main
     with:
       working-directory: web
